@@ -1,0 +1,64 @@
+html{
+  scroll-behavior: smooth;
+}
+
+@import "tailwindcss";
+
+:root {
+  --font-poppins: "Poppins", sans-serif;
+  --blue:#3DA1E1;
+}
+
+body {
+  font-family: var(--font-poppins);
+  color: #515151;
+  background-color: #fff;
+}
+
+.btn{
+  background-color: var(--blue);
+  color: #fff;
+  border-radius: 10px;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.btn:hover{
+  background-color:#47b8ff;
+}
+
+@media (min-width: 1240px ) {
+  .container1{
+    width: 100%;
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-top: 12vh;
+    padding-bottom: 12vh;
+  }
+}
+
+@media (max-width: 1240px ) {
+  .container1{
+    width: 100%;
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-top: 12vh;
+    padding-bottom: 12vh;
+  }
+}
+
+@media (max-width: 768px ) {
+  .container1{
+    width: 100%;
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-top: 5vh;
+    padding-bottom: 5vh;
+  }
+}
+
+.blue-clr{
+  color: #3DA1E1;
+}
